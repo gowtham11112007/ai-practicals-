@@ -1,0 +1,5 @@
+# Ignore auto-generated output screenshots
+output_*.png
+
+# Ignore the screenshot generator script
+generate_screenshots.py
